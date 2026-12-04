@@ -1,0 +1,14 @@
+{
+  "name": "local-upload-proxy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Chunked local upload proxy with window/retry/content verification comparison",
+  "scripts": {
+    "start": "node demo.mjs",
+    "test": "node demo.mjs --tests --variants exclusive-perRequest"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
